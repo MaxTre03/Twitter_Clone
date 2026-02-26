@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #15202B;   
+    color: #E7E9EA;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    width: 100%;
+    height: 60px;
+    background-color: #192734; 
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    padding: 0 20px;
+    border-bottom: 1px solid #38444D;
+}
+
+.nav-spacer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-circle {
+    width: 40px;
+    height: 40px;
+    background-color: #1DA1F2;  
+    border-radius: 50%;
+}
+
+.nav-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #E7E9EA;
+}
+
+
+.main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 30px 16px; 
+}
+
+.card {
+  width: 100%;
+  max-width: 720px;      
+  background: #0f1720;   
+  border: 1px solid #2f3b46;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.tweet-actions {
+    display: flex;
+    width: 100%;
+    justify-content: space-around; 
+    margin-top: 20px;
+    color: #8b98a5;
+    
+}
+
+.icons {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    cursor: pointer;
+    filter: invert(70%) brightness(80%);
+}
+
+.tweeting {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.tweeting-text {
+  flex: 1;
+  width: 100%;
+}
+.right{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.tweet {
+  display: flex;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #2f3b46;
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #b9c1c7;
+  flex: 0 0 auto;
+}
+
+.composer-right {
+  flex: 1;
+}
+
+
+.tweet-content {
+  flex: 1;         
+  width: 100%;
+}
+
+.textarea{
+  width: 100%;
+  min-height: 80px;
+  resize: none;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #E7E9EA;
+  font-size: 18px;
+}
+
+.tweet-button {
+  background-color: #1DA1F2;   
+  color: white;
+  border: none;
+  border-radius: 999px;      
+  padding: 6px 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.tweet-button:hover {
+  filter: brightness(1.25);
+}
+
+.tweet-button:active {
+  transform: scale(0.97);
+}
+.tweet-button:disabled{
+  background-color: #657786;  
+  opacity: 0.6;
+  cursor: not-allowed;
+}

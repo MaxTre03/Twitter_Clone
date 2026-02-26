@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter_Clone</title>
+
+    <link rel="stylesheet" href="../Twitter_Clone/css/styles.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-spacer">
+        <img src="../Twitter_Clone/imgs/twitter_logo.png" class="logo-circle" alt="Tweeter Logo">
+        <h1 class="nav-title">Twitter</h1>
+        </div>
+     </div>
+        <main class="main">
+  <section class="card">
+
+    <div class="tweeting">
+      <div class="avatar"></div>
+
+      <div class="tweeting-text">
+        <textarea class="textarea" placeholder="What's happening?" maxlength="160"></textarea>
+
+        <div class="right">
+          <span id="char-count">160 char remaining</span>
+          <button id="tweet-btn" class="tweet-button">Tweet</button>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="tweet">
+      <div class="avatar"></div>
+
+      <div class="tweet-content">
+        <div>
+          <strong>Max Trevino</strong>
+          <span>@Max.utrgv</span>
+          <span>- 5hr ago</span>
+        </div>
+
+        <p>did I do this right?</p>
+
+        <div class="tweet-actions">
+          <img src="../Twitter_Clone/imgs/chat.png" class="icons" alt="comment"><p>77</p>
+          <img src="../Twitter_Clone/imgs/retweet.png" class="icons" alt="retweet">
+          <img src="../Twitter_Clone/imgs/heart.png" class="icons" alt="like"> <p>8</p>
+          <img src="../Twitter_Clone/imgs/share.png" class="icons" alt="share">
+        </div>
+      </div>
+    </div>
+
+  </section>
+</main>
+   
+    
+   <script src="../Twitter_Clone/js/jquery-4.0.0.min.js"></script>
+   <script src="../Twitter_Clone/js/function.js"></script>
+
+</body>
+</html>
